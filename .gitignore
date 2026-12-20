@@ -1,0 +1,14 @@
+# Local assessment inputs, supplied scorer and generated deliverables
+/data/
+/score.py
+*.csv
+*.pdf
+*.png
+*.zip
+/output/
+/scorer_results/
+/tmp/
+.venv/
+__pycache__/
+*.py[cod]
+.env
